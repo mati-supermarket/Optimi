@@ -1,0 +1,87 @@
+# Optimi
+
+> Optimi (Optilink SRL) — IVD Digital Solutions. Software de gestión (LIS) para laboratorios de análisis clínicos, anatomía patológica, bancos de sangre y entidades bioquímicas. Más de 20 años de trayectoria en Latinoamérica. | Management software (LIS) for clinical laboratories, anatomic pathology labs, blood banks and biochemistry associations. | Software de gestão (LIS) para laboratórios de análises clínicas, anatomia patológica, bancos de sangue e entidades bioquímicas.
+
+Site languages: Spanish (default), English, Portuguese (Brazil). Every page has the same content in the three languages; use the section that matches the language of the question.
+
+## Company facts
+
+- Brand: Optimi. Legal entity: Optilink SRL (Argentina).
+- Sector: IVD (in vitro diagnostics) digital solutions, laboratory information systems (LIS).
+- Presence: Argentina, Uruguay, Ecuador, Panamá, Costa Rica, Guatemala y México.
+- Offices: Santa Fe (Rosaura Schweizer 1590, Río Arriba Work Center, Santa Fe, Argentina) and Rosario (Complejo Galinda, Funes, Santa Fe, Argentina).
+- Sales contact: contacto@optimi.com.ar · +54 0342 4127000
+- After-sales support: soporte@optimi.com.ar · +54 0342 4127000
+
+## Español (Argentina y Latinoamérica)
+
+### Productos y servicios
+
+- [Productos y servicios](https://www.optimi.com.ar/productos/)
+- [Optimi pathway](https://www.optimi.com.ar/productos/optimi-pathway/): Sistema de Gestión de Laboratorios de Anatomía Patológica. LIS web para anatomía patológica, citología y biología molecular, con trazabilidad integral de muestras, dictado de informes por voz y flujos de trabajo personalizables, para laboratorios únicos o redes multisite.
+- [Optimi lab](https://www.optimi.com.ar/productos/optimi-lab/): Sistema de Gestión Integral de Laboratorios de Análisis Clínicos (LIS). LIS para automatizar y escalar laboratorios de análisis clínicos, microbiología y redes de salud: admisión multicanal, trazabilidad por código de barras, conectividad ASTM/HL7 con autoanalizadores e integración con HIS.
+- [Optimi Hub](https://www.optimi.com.ar/productos/optimi-hub/): Sistema Integral de Gestión para Entidades Bioquímicas. Plataforma que integra auditoría en línea, facturación, liquidaciones a profesionales, contabilidad y proveeduría web, conectada con laboratorios, obras sociales y profesionales.
+- [Optimi Blood](https://www.optimi.com.ar/productos/optimi-blood/): Sistema de Gestión para Bancos de Sangre. Plataforma para administrar, controlar y garantizar la trazabilidad en bancos de sangre y servicios de hemoterapia, desde la admisión del donante hasta la transfusión al paciente.
+- [Optimi AUOL](https://www.optimi.com.ar/productos/optimi-auol/): Auditoría On Line. Validación y auditoría de solicitudes médicas del laboratorio en tiempo real vía Internet, con reglas automáticas de cobertura, periodicidad y género.
+- [Optimi Web](https://www.optimi.com.ar/productos/optimi-web/): Aplicación Web de Resultados. Portales web para que médicos, laboratorios derivantes y pacientes accedan de forma directa y segura a los resultados, con acceso por código QR e historial de estudios en PDF.
+- [Optimi Link](https://www.optimi.com.ar/productos/optimi-link/): Interfaces e integraciones. Conexión con instrumentos de cualquier marca y modelo del mercado, middlewares, HIS públicos y privados, otros LIS e instituciones públicas como SISA o ARCA.
+- [Optimi BI - IA](https://www.optimi.com.ar/productos/optimi-bi-ia/): Automatización con inteligencia artificial. Envío automatizado de resultados por WhatsApp, captura e interpretación de órdenes médicas mediante OCR/IA y agente virtual de precarga y autorización de órdenes.
+
+### Otras páginas
+
+- [Inicio](https://www.optimi.com.ar/)
+- [Empresa](https://www.optimi.com.ar/empresa/)
+- [Clientes y usuarios](https://www.optimi.com.ar/clientes/)
+- [Novedades](https://www.optimi.com.ar/novedades/)
+- [Contacto](https://www.optimi.com.ar/contacto/)
+- [Política de privacidad](https://www.optimi.com.ar/politica-de-privacidad/)
+
+## English (United States and international)
+
+### Products and services
+
+- [Products and services](https://www.optimi.com.ar/en/products/)
+- [Optimi pathway](https://www.optimi.com.ar/en/products/optimi-pathway/): Anatomic Pathology Laboratory Management System. Web-based LIS for anatomic pathology, cytology and molecular biology, with end-to-end sample traceability, voice report dictation and customizable workflows, for single labs or multisite networks.
+- [Optimi lab](https://www.optimi.com.ar/en/products/optimi-lab/): Comprehensive Clinical Laboratory Management System (LIS). LIS to automate and scale clinical laboratories, microbiology and healthcare networks: multichannel admission, barcode traceability, ASTM/HL7 connectivity with analyzers and HIS integration.
+- [Optimi Hub](https://www.optimi.com.ar/en/products/optimi-hub/): Comprehensive Management System for Biochemistry Associations. Platform that brings together online auditing, billing, payments to professionals, accounting and web procurement, connected to laboratories, health insurers and professionals.
+- [Optimi Blood](https://www.optimi.com.ar/en/products/optimi-blood/): Blood Bank Management System. Platform to manage, control and guarantee traceability in blood banks and hemotherapy services, from donor admission to patient transfusion.
+- [Optimi AUOL](https://www.optimi.com.ar/en/products/optimi-auol/): Online Auditing. Real-time online validation and auditing of laboratory test orders, with automatic rules for coverage, frequency and gender.
+- [Optimi Web](https://www.optimi.com.ar/en/products/optimi-web/): Results Web Application. Web portals that give physicians, referring laboratories and patients direct, secure access to results, with QR code access and PDF test history.
+- [Optimi Link](https://www.optimi.com.ar/en/products/optimi-link/): Interfaces and integrations. Connectivity with instruments of any brand and model on the market, middleware, public and private HIS, other LIS and public institutions.
+- [Optimi BI - AI](https://www.optimi.com.ar/en/products/optimi-bi-ia/): Automation with artificial intelligence. Automated delivery of results via WhatsApp, capture and interpretation of medical orders using OCR/AI, and a virtual agent for order pre-registration and authorization.
+
+### Other pages
+
+- [Home](https://www.optimi.com.ar/en/)
+- [Company](https://www.optimi.com.ar/en/company/)
+- [Clients and users](https://www.optimi.com.ar/en/clients/)
+- [News](https://www.optimi.com.ar/en/news/)
+- [Contact](https://www.optimi.com.ar/en/contact/)
+- [Privacy policy](https://www.optimi.com.ar/en/privacy-policy/)
+
+## Português (Brasil)
+
+### Produtos e serviços
+
+- [Produtos e serviços](https://www.optimi.com.ar/pt/produtos/)
+- [Optimi pathway](https://www.optimi.com.ar/pt/produtos/optimi-pathway/): Sistema de Gestão de Laboratórios de Anatomia Patológica. LIS web para anatomia patológica, citologia e biologia molecular, com rastreabilidade integral de amostras, ditado de laudos por voz e fluxos de trabalho personalizáveis, para laboratórios únicos ou redes multisite.
+- [Optimi lab](https://www.optimi.com.ar/pt/produtos/optimi-lab/): Sistema de Gestão Integral de Laboratórios de Análises Clínicas (LIS). LIS para automatizar e escalar laboratórios de análises clínicas, microbiologia e redes de saúde: admissão multicanal, rastreabilidade por código de barras, conectividade ASTM/HL7 com autoanalisadores e integração com HIS.
+- [Optimi Hub](https://www.optimi.com.ar/pt/produtos/optimi-hub/): Sistema Integral de Gestão para Entidades Bioquímicas. Plataforma que integra auditoria online, faturamento, repasses a profissionais, contabilidade e compras via web, conectada a laboratórios, operadoras de saúde e profissionais.
+- [Optimi Blood](https://www.optimi.com.ar/pt/produtos/optimi-blood/): Sistema de Gestão para Bancos de Sangue. Plataforma para administrar, controlar e garantir a rastreabilidade em bancos de sangue e serviços de hemoterapia, da admissão do doador à transfusão ao paciente.
+- [Optimi AUOL](https://www.optimi.com.ar/pt/produtos/optimi-auol/): Auditoria Online. Validação e auditoria de solicitações médicas do laboratório em tempo real pela Internet, com regras automáticas de cobertura, periodicidade e gênero.
+- [Optimi Web](https://www.optimi.com.ar/pt/produtos/optimi-web/): Aplicação Web de Resultados. Portais web para que médicos, laboratórios de apoio e pacientes acessem os resultados de forma direta e segura, com acesso por código QR e histórico de exames em PDF.
+- [Optimi Link](https://www.optimi.com.ar/pt/produtos/optimi-link/): Interfaces e integrações. Conexão com instrumentos de qualquer marca e modelo do mercado, middlewares, HIS públicos e privados, outros LIS e instituições públicas.
+- [Optimi BI - IA](https://www.optimi.com.ar/pt/produtos/optimi-bi-ia/): Automação com inteligência artificial. Envio automatizado de resultados por WhatsApp, captura e interpretação de pedidos médicos por OCR/IA e agente virtual de pré-cadastro e autorização de pedidos.
+
+### Outras páginas
+
+- [Início](https://www.optimi.com.ar/pt/)
+- [Empresa](https://www.optimi.com.ar/pt/empresa/)
+- [Clientes e usuários](https://www.optimi.com.ar/pt/clientes/)
+- [Novidades](https://www.optimi.com.ar/pt/novidades/)
+- [Contato](https://www.optimi.com.ar/pt/contato/)
+- [Política de privacidade](https://www.optimi.com.ar/pt/politica-de-privacidade/)
+
+## Optional
+
+- [Sitemap](https://www.optimi.com.ar/sitemap-index.xml)
