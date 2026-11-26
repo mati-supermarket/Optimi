@@ -1664,5 +1664,45 @@
         </div>
       </div>
     </footer>
+  <script>
+  // Novedades: arrastrar el slider con el mouse
+  (function () {
+    var slider = document.querySelector(".news-slider");
+    if (!slider) return;
+    var dragging = false;
+    var moved = false;
+    var startX = 0;
+    var startScroll = 0;
+    slider.addEventListener("mousedown", function (e) {
+      if (e.button !== 0) return;
+      dragging = true;
+      moved = false;
+      startX = e.pageX;
+      startScroll = slider.scrollLeft;
+    });
+    window.addEventListener("mousemove", function (e) {
+      if (!dragging) return;
+      var dx = e.pageX - startX;
+      if (!moved && Math.abs(dx) > 5) {
+        moved = true;
+        slider.classList.add("is-dragging");
+      }
+      if (moved) slider.scrollLeft = startScroll - dx;
+    });
+    window.addEventListener("mouseup", function () {
+      if (!dragging) return;
+      dragging = false;
+      slider.classList.remove("is-dragging");
+    });
+    slider.addEventListener("click", function (e) {
+      if (moved) {
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }
+    }, true);
+    slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })();
+</script>
   </body>
 </html>

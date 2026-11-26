@@ -709,6 +709,7 @@
         });
       }
     </script>
+  
     <main id="main">
       <div class="page news-page">
         <div class="container news-page__head">
@@ -1108,7 +1109,24 @@
                 International Congress of Oncology and Oncology Nursing | Mexico
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  We had the privilege of participating in the 3rd International Congress of Oncology and Oncology Nursing, 
+                  organized by Grupo Ángeles at the Hospital Ángeles Pedregal Auditorium in Mexico City, from April 22 to 26, 2025.
+                </p>
+                <p>
+                  The event brought together more than 20 international experts and over 100 national leaders, 
+                  providing a key platform for the comprehensive approach to cancer, with a focus on prevention, diagnosis, treatment, and future advances in oncology care.
+                </p>
+                <p>
+                  We presented our solution for pathology laboratories, emphasizing report standardization as a strategy to improve quality,
+                   traceability, and efficiency in diagnostic workflows. During the presentation, we also demonstrated Optimi PATH, 
+                   the first version of our solution, and introduced Pathway, the evolution of the system that expands its capabilities to support other diagnostic workflows.
+                </p>
+                <p>
+                  Our participation in this Congress reaffirms our commitment to technological innovation in the service of healthcare, supporting professionals, patients, and caregivers in the challenge that cancer represents.
+                </p>
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1224,7 +1242,20 @@
                 51st Argentine Congress of Pathology
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  In November, we had the privilege of participating in the 51st Argentine Congress of Pathology, held in the city of Rosario, where experts and professionals shared their knowledge and the latest advances in the field of pathology.
+                </p>
+                <p>
+                  It was an excellent opportunity to strengthen relationships, deepen our connections with existing clients, and introduce ourselves to attendees and colleagues.
+                </p>
+                <p>
+                  We would like to thank the Argentine Society of Pathology and everyone who made our participation possible and allowed us to be part of such an enriching event.
+                </p>
+                <p>
+                  We are proud to contribute to the advancement of pathology and healthcare in general, and we remain committed to continuous improvement and excellence in our products and services.
+                </p>
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1400,5 +1431,45 @@
         </div>
       </div>
     </footer>
+    <script>
+  // Novedades: arrastrar el slider con el mouse
+  (function () {
+    var slider = document.querySelector(".news-slider");
+    if (!slider) return;
+    var dragging = false;
+    var moved = false;
+    var startX = 0;
+    var startScroll = 0;
+    slider.addEventListener("mousedown", function (e) {
+      if (e.button !== 0) return;
+      dragging = true;
+      moved = false;
+      startX = e.pageX;
+      startScroll = slider.scrollLeft;
+    });
+    window.addEventListener("mousemove", function (e) {
+      if (!dragging) return;
+      var dx = e.pageX - startX;
+      if (!moved && Math.abs(dx) > 5) {
+        moved = true;
+        slider.classList.add("is-dragging");
+      }
+      if (moved) slider.scrollLeft = startScroll - dx;
+    });
+    window.addEventListener("mouseup", function () {
+      if (!dragging) return;
+      dragging = false;
+      slider.classList.remove("is-dragging");
+    });
+    slider.addEventListener("click", function (e) {
+      if (moved) {
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }
+    }, true);
+    slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })();
+</script>
   </body>
 </html>

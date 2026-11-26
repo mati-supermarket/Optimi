@@ -1108,7 +1108,23 @@
                 Congresso Internacional de Oncologia e Enfermagem Oncológica | México
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  Em abril de 2025, tivemos a honra de participar do Congresso Internacional de Oncologia e Enfermagem
+                  Oncológica no México, um evento de grande relevância para a comunidade médica e científica da região.
+                </p>
+                <p>
+                  O evento reuniu mais de 20 referências internacionais e mais de 100 líderes nacionais, sendo um espaço fundamental
+                   para a abordagem integral do câncer, com foco na prevenção, no diagnóstico, no tratamento e nos avanços futuros na assistência oncológica.
+                </p>
+                <p>
+                  Apresentamos nossa solução para laboratórios de anatomia patológica, destacando a padronização de laudos como estratégia para melhorar a qualidade, a rastreabilidade e a eficiência do trabalho diagnóstico. 
+                  Durante a apresentação, também foi realizada uma demonstração do Optimi PATH, a primeira versão da nossa solução, e apresentado o Pathway, a evolução do sistema que amplia suas capacidades para outros fluxos de trabalho diagnósticos.
+                </p>
+                <p>
+                  Nossa participação neste Congresso reafirma nosso compromisso com a inovação tecnológica a serviço da saúde, apoiando profissionais, pacientes e cuidadores no desafio que o câncer representa.
+                </p>
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1224,7 +1240,21 @@
                 51º Congresso Argentino de Patologia
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  Em novembro, tivemos o privilégio de participar do 51º Congresso Argentino de Patologia, realizado na cidade de Rosário, 
+                  onde especialistas e profissionais compartilharam seus conhecimentos e os avanços mais recentes na área da patologia.
+                </p>
+                <p>
+                  Foi uma excelente oportunidade para fortalecer relacionamentos, estreitar laços com nossos clientes atuais e nos apresentar aos participantes e colegas.
+                </p>
+                <p>
+                  Agradecemos à Sociedade Argentina de Patologia e a todas as pessoas que tornaram nossa participação possível e nos permitiram fazer parte desse espaço tão enriquecedor.
+                </p>
+                <p>
+                  Temos orgulho de contribuir para o desenvolvimento da patologia e da saúde em geral, e seguimos comprometidos com a melhoria contínua e a excelência em nossos produtos e serviços.
+                </p>
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1400,5 +1430,45 @@
         </div>
       </div>
     </footer>
+  <script>
+  // Novedades: arrastrar el slider con el mouse
+  (function () {
+    var slider = document.querySelector(".news-slider");
+    if (!slider) return;
+    var dragging = false;
+    var moved = false;
+    var startX = 0;
+    var startScroll = 0;
+    slider.addEventListener("mousedown", function (e) {
+      if (e.button !== 0) return;
+      dragging = true;
+      moved = false;
+      startX = e.pageX;
+      startScroll = slider.scrollLeft;
+    });
+    window.addEventListener("mousemove", function (e) {
+      if (!dragging) return;
+      var dx = e.pageX - startX;
+      if (!moved && Math.abs(dx) > 5) {
+        moved = true;
+        slider.classList.add("is-dragging");
+      }
+      if (moved) slider.scrollLeft = startScroll - dx;
+    });
+    window.addEventListener("mouseup", function () {
+      if (!dragging) return;
+      dragging = false;
+      slider.classList.remove("is-dragging");
+    });
+    slider.addEventListener("click", function (e) {
+      if (moved) {
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }
+    }, true);
+    slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })();
+</script>
   </body>
 </html>

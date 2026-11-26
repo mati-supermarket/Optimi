@@ -666,8 +666,16 @@ a {
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
-  scrollbar-color: #fff6 transparent;
+  scrollbar-width: none;
+  cursor: grab;
+}
+.news-slider::-webkit-scrollbar {
+  display: none;
+}
+.news-slider.is-dragging {
+  cursor: grabbing;
+  scroll-snap-type: none;
+  user-select: none;
 }
 .news-slider > li {
   flex: none;

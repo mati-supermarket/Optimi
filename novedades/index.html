@@ -712,6 +712,7 @@
         });
       }
     </script>
+ 
     <main id="main">
       <div class="page news-page">
         <div class="container news-page__head">
@@ -1114,7 +1115,14 @@
                 Congreso Internacional de Oncología y Enfermería Oncológica | México
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  Hemos tenido el privilegio de participar del 3er. Congreso Internacional de Oncología y de Enfermería Oncológica, organizado por Grupo Ángeles en el Auditorio del Hospital Ángeles Pedregal, Ciudad de México, del 22 al 26 de abril de 2025.El evento reunió a más de 20 referentes internacionales y más de 100 líderes nacionales, y fue un espacio clave para el abordaje integral del cáncer, con foco en la prevención, el diagnóstico, el tratamiento y los avances futuros en la atención oncológica.Presentamos nuestra solución para laboratorios de anatomía patológica, haciendo hincapié en la
+estandarización de informes como estrategia para mejorar la calidad, la trazabilidad y la eficiencia en el trabajo diagnóstico. Durante la presentación, también se mostró una demo de Optimi PATH, la primera versión de nuestra solución, y se introdujo pathway, la evolución del sistema que amplía sus capacidades hacia otros flujos de trabajo
+diagnósticos. La participación en este Congreso reafirma nuestro compromiso con la innovación tecnológica al servicio de la salud, acompañando a profesionales, pacientes y cuidadores en el desafío que representa el cáncer.
+                </p>
+                
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1230,7 +1238,14 @@
                 51° Congreso Argentino de Patología
               </h2>
 
-              <div class="news-detail__text"></div>
+              <div class="news-detail__text">
+                <p>
+                  En el mes de noviembre tuvimos el privilegio de formar parte del 51° Congreso Argentino de Patología, llevado a cabo en la ciudad de Rosario, donde expertos y profesionales compartieron conocimientos y avances en el campo de la patología. 
+                </p>
+                <p>
+                  Fue una excelente oportunidad para fortalecer relaciones, estrechar lazos con clientes actuales y presentarnos ante asistentes y colegas.Agradecemos a la Sociedad Argentina de Patología y a todos las personas que hicieron posible nuestra presencia y nos permitieron ser parte de este espacio tan enriquecedor.Nos sentimos orgullosos de contribuir al desarrollo de la patología y la salud en general, y seguiremos comprometidos con la mejora continua y la excelencia en nuestros productos y servicios.
+                </p>
+              </div>
 
               <a class="link-arrow news-detail__close" href="#news-list">
                 <svg class="arrow-icon"
@@ -1406,5 +1421,45 @@
         </div>
       </div>
     </footer>
+     <script>
+  // Novedades: arrastrar el slider con el mouse
+  (function () {
+    var slider = document.querySelector(".news-slider");
+    if (!slider) return;
+    var dragging = false;
+    var moved = false;
+    var startX = 0;
+    var startScroll = 0;
+    slider.addEventListener("mousedown", function (e) {
+      if (e.button !== 0) return;
+      dragging = true;
+      moved = false;
+      startX = e.pageX;
+      startScroll = slider.scrollLeft;
+    });
+    window.addEventListener("mousemove", function (e) {
+      if (!dragging) return;
+      var dx = e.pageX - startX;
+      if (!moved && Math.abs(dx) > 5) {
+        moved = true;
+        slider.classList.add("is-dragging");
+      }
+      if (moved) slider.scrollLeft = startScroll - dx;
+    });
+    window.addEventListener("mouseup", function () {
+      if (!dragging) return;
+      dragging = false;
+      slider.classList.remove("is-dragging");
+    });
+    slider.addEventListener("click", function (e) {
+      if (moved) {
+        e.preventDefault();
+        e.stopPropagation();
+        moved = false;
+      }
+    }, true);
+    slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
+  })();
+</script>
   </body>
 </html>
