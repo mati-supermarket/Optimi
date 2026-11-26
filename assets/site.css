@@ -668,6 +668,10 @@ a {
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   cursor: grab;
+    /* Degradé del borde izquierdo (#00182C -> transparente). --fade (0 a 1) lo actualiza el script según el scroll. */
+  --fade-size: clamp(8rem, 10.4vw, 12.5rem);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 0)));
+  mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 0)));
 }
 .news-slider::-webkit-scrollbar {
   display: none;
