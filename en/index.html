@@ -1695,11 +1695,7 @@
       }
     }, true);
     slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
-        function updateFade() {
-      slider.style.setProperty("--fade", Math.min(slider.scrollLeft / 200, 1));
-    }
-    slider.addEventListener("scroll", updateFade, { passive: true });
-    updateFade();
+
   })();
 </script>
   </body>

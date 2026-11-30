@@ -1095,35 +1095,56 @@
 
       <script type="module">
         // src/components/home/Experience.astro?astro&type=script&index=0&lang.ts
-        var numbers = document.querySelectorAll("[data-count-to]");
+        var stats = document.querySelector(".stats");
+        var numbers = stats?.querySelectorAll("[data-count-to]") ?? [];
         var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (numbers.length > 0 && !reduceMotion && "IntersectionObserver" in window) {
-          const animate = (el) => {
+        if (numbers.length > 0) {
+          const animateNumber = (el, delay) => {
             const to = Number(el.dataset.countTo);
-            const from = Number(el.dataset.countFrom);
-            const step = Number(el.dataset.countStep);
-            const values = [];
-            for (let v = from; v < to; v += step) values.push(v);
-            values.push(to);
-            let index = 0;
-            el.textContent = String(values[0]);
-            const timer = window.setInterval(() => {
-              index += 1;
-              el.textContent = String(values[index]);
-              if (index >= values.length - 1) window.clearInterval(timer);
-            }, 1200 / values.length);
+            if (reduceMotion) {
+              el.textContent = String(to);
+              return;
+            }
+
+            window.setTimeout(() => {
+              const duration = 1500;
+              const start = performance.now();
+
+              const step = (timestamp) => {
+                const progress = Math.min((timestamp - start) / duration, 1);
+                const ease = 1 - Math.pow(1 - progress, 3);
+                el.textContent = String(Math.floor(ease * to));
+
+                if (progress < 1) {
+                  window.requestAnimationFrame(step);
+                } else {
+                  el.textContent = String(to);
+                }
+              };
+
+              window.requestAnimationFrame(step);
+            }, delay);
           };
-          const observer = new IntersectionObserver(
-            (entries) => {
-              for (const entry of entries) {
-                if (!entry.isIntersecting) continue;
-                animate(entry.target);
-                observer.unobserve(entry.target);
-              }
-            },
-            { threshold: 0.6 },
-          );
-          numbers.forEach((el) => observer.observe(el));
+
+          if (reduceMotion || !("IntersectionObserver" in window)) {
+            numbers.forEach((el) => {
+              el.textContent = String(Number(el.dataset.countTo));
+            });
+          } else if (stats) {
+            stats.classList.add("is-ready");
+            const observer = new IntersectionObserver(
+              (entries) => {
+                for (const entry of entries) {
+                  if (!entry.isIntersecting) continue;
+                  stats.classList.add("is-visible");
+                  numbers.forEach((el, index) => animateNumber(el, 120 * index));
+                  observer.unobserve(entry.target);
+                }
+              },
+              { threshold: 0.6 },
+            );
+            observer.observe(stats);
+          }
         }
       </script>
       <section id="presence" class="presence" aria-labelledby="presence-title">
@@ -1702,11 +1723,7 @@
       }
     }, true);
     slider.addEventListener("dragstart", function (e) { e.preventDefault(); });
-        function updateFade() {
-      slider.style.setProperty("--fade", Math.min(slider.scrollLeft / 200, 1));
-    }
-    slider.addEventListener("scroll", updateFade, { passive: true });
-    updateFade();
+
   })();
 </script>
   </body>

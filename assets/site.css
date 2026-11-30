@@ -665,13 +665,12 @@ a {
   padding-right: clamp(1rem, 3.1vw, 3.75rem);
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory;
   scrollbar-width: none;
   cursor: grab;
     /* Degradé del borde izquierdo (#00182C -> transparente). --fade (0 a 1) lo actualiza el script según el scroll. */
   --fade-size: clamp(8rem, 10.4vw, 12.5rem);
-  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 0)));
-  mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 0)));
+  -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 1)));
+  mask-image: linear-gradient(90deg, transparent 0, #000 calc(var(--fade-size) * var(--fade, 1)));
 }
 .news-slider::-webkit-scrollbar {
   display: none;
