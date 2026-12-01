@@ -287,6 +287,12 @@
   padding-left: var(--fade-size);
   scroll-padding-left: var(--fade-size);
 }
+.news__carousel {
+  min-width: 0;
+}
+.news__carousel .news-slider-controls {
+  margin-top: 1.5rem;
+}
 .news__cta {
   display: flex;
   justify-content: center;
