@@ -768,6 +768,34 @@ a {
 /* ===== product-card ===== */
 .product-card {
   position: relative;
+  --card-lift: 0px;
+  --card-rotate-x: 0deg;
+  --card-rotate-y: 0deg;
+  transform:
+    perspective(900px)
+    translateY(var(--card-lift))
+    rotateX(var(--card-rotate-x))
+    rotateY(var(--card-rotate-y));
+  transform-origin: center;
+  transition:
+    transform 320ms var(--ease-out),
+    filter 320ms var(--ease-out),
+    box-shadow 320ms var(--ease-out);
+  will-change: transform;
+}
+@media (hover: hover) {
+  .product-card:hover {
+    --card-lift: -5px;
+    filter: drop-shadow(0 12px 18px rgb(0 24 44 / 22%));
+  }
+}
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .product-card {
+    --card-lift: 0px;
+    --card-rotate-x: 0deg;
+    --card-rotate-y: 0deg;
+    transform: none;
+  }
 }
 .product-card__body {
   display: flex;
