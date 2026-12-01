@@ -20,6 +20,7 @@ docs/REVISION-SEO-GEO.md                Informe de la revisión y pendientes
 ## Cómo editar
 - **Un texto:** cada idioma es un archivo distinto. Cambiar un párrafo = editar el mismo lugar en las 3 versiones.
 - **Estilos:** las clases siguen la convención BEM: `bloque__elemento--modificador` (ej. `product-card__title`, `product-card--featured`). Para tocar un estilo, buscar el nombre de la clase en los 3 CSS; cada archivo tiene secciones `/* ===== componente ===== */`.
+- **Rutas locales:** usar rutas relativas a cada `index.html` (`./assets/...` en la raíz, `../assets/...` en una carpeta y `../../assets/...` en una subcarpeta). En los CSS, referenciar recursos relativos al propio CSS. Así funcionan tanto GitHub Pages bajo `/Optimi/` como el dominio propio.
 - **Encabezados:** un solo `<h1>` por página; `<h2>` por sección; `<h3>` dentro de una sección. No saltear niveles.
 - **Imágenes nuevas:** agregar siempre `alt` descriptivo (o `alt=""` si es decorativa), `width` y `height`.
 

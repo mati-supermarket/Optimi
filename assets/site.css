@@ -7,14 +7,14 @@
   font-style: normal;
   font-display: swap;
   font-weight: 200 800;
-  src: url("/assets/plus-jakarta-sans-latin-wght-normal.woff2") format("woff2-variations");
+  src: url("./plus-jakarta-sans-latin-wght-normal.woff2") format("woff2-variations");
 }
 @font-face {
   font-family: "Sora";
   font-style: normal;
   font-display: swap;
   font-weight: 400;
-  src: url("/assets/sora-latin-400-normal.woff2") format("woff2");
+  src: url("./sora-latin-400-normal.woff2") format("woff2");
 }
 /* Fuente de respaldo con métricas ajustadas: minimiza el salto (CLS) al cargar la webfont. */
 @font-face {
