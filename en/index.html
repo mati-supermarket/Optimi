@@ -1666,15 +1666,30 @@
     var moved = false;
     var startX = 0;
     var startScroll = 0;
+    var velocity = 0;
+    var lastX = 0;
+    var lastTime = 0;
+    var inertiaFrame = 0;
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     slider.addEventListener("mousedown", function (e) {
       if (e.button !== 0) return;
+      if (inertiaFrame) cancelAnimationFrame(inertiaFrame);
+      inertiaFrame = 0;
+      velocity = 0;
       dragging = true;
       moved = false;
       startX = e.pageX;
       startScroll = slider.scrollLeft;
+      lastX = e.pageX;
+      lastTime = performance.now();
     });
     window.addEventListener("mousemove", function (e) {
       if (!dragging) return;
+      var now = performance.now();
+      var elapsed = Math.max(now - lastTime, 1);
+      velocity = Math.max(-1.2, Math.min(1.2, -(e.pageX - lastX) / elapsed));
+      lastX = e.pageX;
+      lastTime = now;
       var dx = e.pageX - startX;
       if (!moved && Math.abs(dx) > 5) {
         moved = true;
@@ -1686,6 +1701,26 @@
       if (!dragging) return;
       dragging = false;
       slider.classList.remove("is-dragging");
+      if (moved && !reduceMotion && Math.abs(velocity) > 0.02) {
+        var previousTime = performance.now();
+        var coast = function (now) {
+          var elapsed = Math.min(now - previousTime, 32);
+          previousTime = now;
+          slider.scrollLeft += velocity * elapsed;
+          velocity *= Math.pow(0.9, elapsed / 16.67);
+          var maxScroll = slider.scrollWidth - slider.clientWidth;
+          if ((slider.scrollLeft <= 0 && velocity < 0) ||
+              (slider.scrollLeft >= maxScroll && velocity > 0)) {
+            velocity = 0;
+          }
+          if (Math.abs(velocity) > 0.02) {
+            inertiaFrame = requestAnimationFrame(coast);
+          } else {
+            inertiaFrame = 0;
+          }
+        };
+        inertiaFrame = requestAnimationFrame(coast);
+      }
     });
     slider.addEventListener("click", function (e) {
       if (moved) {
