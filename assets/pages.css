@@ -534,6 +534,9 @@
   .product__content p {
     text-align: justify;
   }
+  .product__content {
+    padding-block-start: clamp(2.5rem, 5vw, 6rem);
+  }
 }
 
 /* ===== catalog ===== */
@@ -554,7 +557,8 @@
 }
 @media (width >= 48em) {
   .catalog__stage {
-    margin-top: clamp(2.5rem, 4vw, 4.5rem);
+    margin-top: clamp(1.5rem, 1.7vw, 2rem);
+    padding-block-start: clamp(4rem, 10.5vw, 13rem);
   }
 }
 .catalog__stage:before {
