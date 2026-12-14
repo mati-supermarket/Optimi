@@ -1,8 +1,6 @@
 # Sitio web Optimi (HTML estático, ES / EN / PT)
 
-Sitio estático: se edita con cualquier editor de texto y se publica tal cual (GitHub Pages o hosting Apache). No hay compilación.
-
-El archivo `.htaccess` configura Apache para mostrar `404.html` ante URLs inexistentes.
+Sitio estático: se edita con cualquier editor de texto y se publica tal cual (GitHub Pages). No hay compilación.
 
 ## Estructura
 ```
